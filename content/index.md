@@ -1,17 +1,17 @@
 # 📈 VSL Funnel Dashboard
 
-_Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend from Meta. Updated 29 Nov 2026, 03:24 GMT, rebuilds nightly._
+_Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend from Meta. Updated 30 Nov 2026, 03:24 GMT, rebuilds nightly._
 
 ## 🎯 The headline — both funnels combined
 
 | | |
 |---|---|
-| **Blended CPA** | **£617** |
-| Total spend | **£19,737.45** |
+| **Blended CPA** | **£625** |
+| Total spend | **£20,013.82** |
 | Total signups | **32** |
 | Who signed | Abdur-rahman Sanni, Adam Luke, Adam Timpson, Alex Mc Fadden, Alexandru Mardari, Benjamin Furuberg, C Beech, C-Jay Harvey, Conor, Daniel  Steer, Georgia, Harry, Hector McFadyen, Joe Gray-Misiuk, Joshua Harvey, Kirstie Hall, Lily  Colmer, Lisa, MR B CAMPBELL, Matt, Mohit, Mrs Rebecca Johnston, Musa Rahat, Phoebe Piggin, Ray Miller, Ross gibbins, Sarita Kannarath, Stephen Webb, Tarik Merrett, Tom Wain, Zeeshan Ahmed, ross lachlan |
 
-> £19,737 spent → 32 signed = **£617 blended cost per signup.** VSL 1.0 (mass avatar) and VSL 2.0 (upgraded avatar) share the load: cheap high-volume + premium low-volume blend into one true acquisition cost.
+> £20,014 spent → 32 signed = **£625 blended cost per signup.** VSL 1.0 (mass avatar) and VSL 2.0 (upgraded avatar) share the load: cheap high-volume + premium low-volume blend into one true acquisition cost.
 
 ---
 
@@ -19,13 +19,13 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Metric | VSL 1.0 | VSL 2.0 | Combined |
 |---|---|---|---|
-| 🎯 **CPA** | **£513** | **£1,066** | **£617** |
+| 🎯 **CPA** | **£521** | **£1,079** | **£625** |
 | 🤝 Signed | 26 | 6 | **32** |
-| 💷 Spent | £13,339.83 | £6,397.62 | **£19,737.45** |
+| 💷 Spent | £13,538.41 | £6,475.41 | **£20,013.82** |
 | ✅ Showed up | 49 | 12 | **61** |
-| 📞 GGPs booked | 100 | 20 | **120** |
-| 📝 Applications | 206 | 57 | **263** |
-| 👀 Opt-ins | 340 | 147 | **487** |
+| 📞 GGPs booked | 101 | 21 | **122** |
+| 📝 Applications | 208 | 58 | **266** |
+| 👀 Opt-ins | 342 | 149 | **491** |
 
 ---
 
@@ -39,14 +39,14 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Metric | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| 💷 Spent | £12,895.92 | £443.91 | **£13,339.83** |
-| 👀 Opt-ins | 293 | 41 | **340** |
-| 📝 Applications | 175 | 15 | **207** |
-| 📞 GGPs booked | 83 | 9 | **101** |
-| ✅ Showed up | 45* | 2 | **50*** |
+| 💷 Spent | £13,094.50 | £443.91 | **£13,538.41** |
+| 👀 Opt-ins | 295 | 41 | **342** |
+| 📝 Applications | 177 | 15 | **209** |
+| 📞 GGPs booked | 84 | 9 | **102** |
+| ✅ Showed up | 45 | 2 | **50*** |
 | 🤝 Signed | 25 | 0 | **26** |
 
-> \* Of those booked, **4** have a call date of today or later (3 UK&I) — not yet had a chance to show up. Show rate will firm up as those calls run.
+> \* Of those booked, **1** have a call date of today or later — not yet had a chance to show up. Show rate will firm up as those calls run.
 
 **Rates**
 
@@ -54,25 +54,25 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 |---|---|---|---|
 | Opt-in → Application | 60% | 37% | **61%** |
 | Application → GGP booked | 47% | 60% | **49%** |
-| GGP show rate | 54% | 22% | **50%** |
+| GGP show rate | 54% | 22% | **49%** |
 | Show → Sign | 56% | 0% | **52%** |
-| Application → Sign | 14% | 0% | **13%** |
+| Application → Sign | 14% | 0% | **12%** |
 
 **Costs**
 
 | Cost | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| Cost per application | £74 | £30 | **£64** |
-| Cost per GGP booked | £155 | £49 | **£132** |
-| Cost per show-up | £287 | £222 | **£267** |
-| **Cost per acquisition (CPA)** | **£516** | **—** | **£513** |
+| Cost per application | £74 | £30 | **£65** |
+| Cost per GGP booked | £156 | £49 | **£133** |
+| Cost per show-up | £291 | £222 | **£271** |
+| **Cost per acquisition (CPA)** | **£524** | **—** | **£521** |
 
 **Ad spend split**
 
 | Band | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| 🔥 Warm | £8,257.18 | £222.02 | **£8,479.20** |
-| ❄️ Cold | £4,638.74 | £221.89 | **£4,860.63** |
+| 🔥 Warm | £8,386.66 | £222.02 | **£8,608.68** |
+| ❄️ Cold | £4,707.84 | £221.89 | **£4,929.73** |
 
 > 🤝 Signed — Abdur-rahman Sanni, Adam Luke, Adam Timpson, Alex Mc Fadden, Alexandru Mardari, Benjamin Furuberg, C Beech, C-Jay Harvey, Daniel  Steer, Hector McFadyen, Joe Gray-Misiuk, Joshua Harvey, Kirstie Hall, Lily  Colmer, MR B CAMPBELL, Mrs Rebecca Johnston, Musa Rahat, Phoebe Piggin, Ray Miller, Ross gibbins, Sarita Kannarath, Stephen Webb, Tarik Merrett, Tom Wain, Zeeshan Ahmed, ross lachlan
 
@@ -91,10 +91,10 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Metric | Value |
 |---|---|
-| 💷 Spent | **£6,397.62** |
-| 👀 Opt-ins | **147** |
-| 📝 Applications | **57** |
-| 📞 GGPs booked | **20** |
+| 💷 Spent | **£6,475.41** |
+| 👀 Opt-ins | **149** |
+| 📝 Applications | **58** |
+| 📞 GGPs booked | **21** |
 | ✅ Showed up | **12** |
 | 🤝 Signed | **6** (Conor, Georgia, Harry, Lisa, Matt, Mohit) |
 
@@ -103,23 +103,23 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 | Step | Rate |
 |---|---|
 | Opt-in → Application | 39% |
-| Application → GGP booked | 35% |
-| GGP show rate | 60% |
+| Application → GGP booked | 36% |
+| GGP show rate | 57% |
 | Show → Sign | 50% |
-| Application → Sign | 11% |
+| Application → Sign | 10% |
 
 **Costs**
 
 | Cost | Value |
 |---|---|
 | Cost per application | £112 |
-| Cost per GGP booked | £320 |
-| Cost per show-up | £533 |
-| **Cost per acquisition (CPA)** | **£1,066** |
+| Cost per GGP booked | £308 |
+| Cost per show-up | £540 |
+| **Cost per acquisition (CPA)** | **£1,079** |
 
 **Ad spend split**
 
-- 🔥 Warm: £5,518.46
+- 🔥 Warm: £5,596.25
 - ❄️ Cold: £879.16
 
 ![VSL 2.0 — upgraded avatar — funnel](vsl2_funnel_stages.png)
@@ -137,4 +137,4 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 > _Applications + GGP-booked are TRUE daily series (from submission timestamps). Opt-ins have no per-day source in the Opt-ins tab, so opt-ins appear as a total only, not a daily line._
 
 ---
-<!-- Auto-generated by the VSL dashboard nightly pipeline. Do not edit by hand. 29 Nov 2026, 03:24 GMT -->
+<!-- Auto-generated by the VSL dashboard nightly pipeline. Do not edit by hand. 30 Nov 2026, 03:24 GMT -->
