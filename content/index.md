@@ -1,17 +1,17 @@
 # 📈 VSL Funnel Dashboard
 
-_Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend from Meta. Updated 15 Dec 2026, 03:24 GMT, rebuilds nightly._
+_Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend from Meta. Updated 16 Dec 2026, 03:24 GMT, rebuilds nightly._
 
 ## 🎯 The headline — both funnels combined
 
 | | |
 |---|---|
-| **Blended CPA** | **£576** |
-| Total spend | **£24,173.99** |
-| Total signups | **42** |
-| Who signed | Abdur-rahman Sanni, Adam Luke, Adam Timpson, Alex Mc Fadden, Alexandru Mardari, Andy Norman, Benjamin Furuberg, C Beech, C-Jay Harvey, Conor, Daniel  Steer, Daud, Georgia, Harry, Hector McFadyen, Joe Gray-Misiuk, Joel Northcott, Joshua Harvey, Kirstie Hall, Lily  Colmer, Lisa, MR B CAMPBELL, Matt, Maverick Hunter, Mohit, Mrs Rebecca Johnston, Mrs philippa l wilkie, Musa Rahat, Phoebe Piggin, Ray Miller, Ross gibbins, Samuel Gyasi, Sarita Kannarath, Sayed Zohib Irshad Gillani, Stephen Webb, Tarik Merrett, Tom Wain, Tommy, Zeeshan Ahmed, francisco costa, katsiaryna beniash-kryvets, ross lachlan |
+| **Blended CPA** | **£570** |
+| Total spend | **£24,528.79** |
+| Total signups | **43** |
+| Who signed | Abdur-rahman Sanni, Adam Luke, Adam Timpson, Alex Mc Fadden, Alexandru Mardari, Andy Norman, Benjamin Furuberg, C Beech, C-Jay Harvey, Conor, Daniel  Steer, Daud, Georgia, Harry, Hector McFadyen, Jessica Morgan, Joe Gray-Misiuk, Joel Northcott, Joshua Harvey, Kirstie Hall, Lily  Colmer, Lisa, MR B CAMPBELL, Matt, Maverick Hunter, Mohit, Mrs Rebecca Johnston, Mrs philippa l wilkie, Musa Rahat, Phoebe Piggin, Ray Miller, Ross gibbins, Samuel Gyasi, Sarita Kannarath, Sayed Zohib Irshad Gillani, Stephen Webb, Tarik Merrett, Tom Wain, Tommy, Zeeshan Ahmed, francisco costa, katsiaryna beniash-kryvets, ross lachlan |
 
-> £24,174 spent → 42 signed = **£576 blended cost per signup.** VSL 1.0 (mass avatar) and VSL 2.0 (upgraded avatar) share the load: cheap high-volume + premium low-volume blend into one true acquisition cost.
+> £24,529 spent → 43 signed = **£570 blended cost per signup.** VSL 1.0 (mass avatar) and VSL 2.0 (upgraded avatar) share the load: cheap high-volume + premium low-volume blend into one true acquisition cost.
 
 ---
 
@@ -19,13 +19,13 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Metric | VSL 1.0 | VSL 2.0 | Combined |
 |---|---|---|---|
-| 🎯 **CPA** | **£494** | **£922** | **£576** |
-| 🤝 Signed | 34 | 8 | **42** |
-| 💷 Spent | £16,801.28 | £7,372.71 | **£24,173.99** |
-| ✅ Showed up | 59 | 17 | **76** |
-| 📞 GGPs booked | 114 | 34 | **148** |
-| 📝 Applications | 241 | 70 | **311** |
-| 👀 Opt-ins | 414 | 182 | **596** |
+| 🎯 **CPA** | **£488** | **£932** | **£570** |
+| 🤝 Signed | 35 | 8 | **43** |
+| 💷 Spent | £17,075.00 | £7,453.79 | **£24,528.79** |
+| ✅ Showed up | 61 | 17 | **78** |
+| 📞 GGPs booked | 115 | 35 | **150** |
+| 📝 Applications | 245 | 71 | **316** |
+| 👀 Opt-ins | 424 | 184 | **608** |
 
 ---
 
@@ -39,40 +39,42 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Metric | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| 💷 Spent | £16,357.37 | £443.91 | **£16,801.28** |
-| 👀 Opt-ins | 365 | 42 | **414** |
-| 📝 Applications | 203 | 16 | **242** |
-| 📞 GGPs booked | 95 | 10 | **115** |
-| ✅ Showed up | 55 | 2 | **60** |
-| 🤝 Signed | 32 | 0 | **34** |
+| 💷 Spent | £16,631.09 | £443.91 | **£17,075.00** |
+| 👀 Opt-ins | 375 | 42 | **424** |
+| 📝 Applications | 207 | 16 | **246** |
+| 📞 GGPs booked | 96 | 10 | **116** |
+| ✅ Showed up | 56* | 2 | **62*** |
+| 🤝 Signed | 33 | 0 | **35** |
+
+> \* Of those booked, **2** have a call date of today or later (2 UK&I) — not yet had a chance to show up. Show rate will firm up as those calls run.
 
 **Rates**
 
 | Step | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| Opt-in → Application | 56% | 38% | **58%** |
-| Application → GGP booked | 47% | 62% | **48%** |
-| GGP show rate | 58% | 20% | **52%** |
-| Show → Sign | 58% | 0% | **57%** |
+| Opt-in → Application | 55% | 38% | **58%** |
+| Application → GGP booked | 46% | 62% | **47%** |
+| GGP show rate | 58% | 20% | **53%** |
+| Show → Sign | 59% | 0% | **56%** |
 | Application → Sign | 16% | 0% | **14%** |
 
 **Costs**
 
 | Cost | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| Cost per application | £81 | £28 | **£69** |
-| Cost per GGP booked | £172 | £44 | **£146** |
-| Cost per show-up | £297 | £222 | **£280** |
-| **Cost per acquisition (CPA)** | **£511** | **—** | **£494** |
+| Cost per application | £80 | £28 | **£69** |
+| Cost per GGP booked | £173 | £44 | **£147** |
+| Cost per show-up | £297 | £222 | **£275** |
+| **Cost per acquisition (CPA)** | **£504** | **—** | **£488** |
 
 **Ad spend split**
 
 | Band | 🇬🇧🇮🇪 UK & Ireland | 🇺🇸🇨🇦 US & Canada | Total |
 |---|---|---|---|
-| 🔥 Warm | £10,464.90 | £222.02 | **£10,686.92** |
-| ❄️ Cold | £5,892.47 | £221.89 | **£6,114.36** |
+| 🔥 Warm | £10,657.06 | £222.02 | **£10,879.08** |
+| ❄️ Cold | £5,974.03 | £221.89 | **£6,195.92** |
 
-> 🤝 Signed — Abdur-rahman Sanni, Adam Luke, Adam Timpson, Alex Mc Fadden, Alexandru Mardari, Andy Norman, Benjamin Furuberg, C Beech, C-Jay Harvey, Daniel  Steer, Hector McFadyen, Joe Gray-Misiuk, Joel Northcott, Joshua Harvey, Kirstie Hall, Lily  Colmer, MR B CAMPBELL, Maverick Hunter, Mrs Rebecca Johnston, Mrs philippa l wilkie, Musa Rahat, Phoebe Piggin, Ray Miller, Ross gibbins, Samuel Gyasi, Sarita Kannarath, Sayed Zohib Irshad Gillani, Stephen Webb, Tarik Merrett, Tom Wain, Zeeshan Ahmed, francisco costa, katsiaryna beniash-kryvets, ross lachlan
+> 🤝 Signed — Abdur-rahman Sanni, Adam Luke, Adam Timpson, Alex Mc Fadden, Alexandru Mardari, Andy Norman, Benjamin Furuberg, C Beech, C-Jay Harvey, Daniel  Steer, Hector McFadyen, Jessica Morgan, Joe Gray-Misiuk, Joel Northcott, Joshua Harvey, Kirstie Hall, Lily  Colmer, MR B CAMPBELL, Maverick Hunter, Mrs Rebecca Johnston, Mrs philippa l wilkie, Musa Rahat, Phoebe Piggin, Ray Miller, Ross gibbins, Samuel Gyasi, Sarita Kannarath, Sayed Zohib Irshad Gillani, Stephen Webb, Tarik Merrett, Tom Wain, Zeeshan Ahmed, francisco costa, katsiaryna beniash-kryvets, ross lachlan
 
 
 > ⚠️ 7 opt-ins / 23 applications couldn't be region-tagged (no timezone + unusable phone) — included in Total, shown separately below.
@@ -89,10 +91,10 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Metric | Value |
 |---|---|
-| 💷 Spent | **£7,372.71** |
-| 👀 Opt-ins | **182** |
-| 📝 Applications | **70** |
-| 📞 GGPs booked | **34** |
+| 💷 Spent | **£7,453.79** |
+| 👀 Opt-ins | **184** |
+| 📝 Applications | **71** |
+| 📞 GGPs booked | **35** |
 | ✅ Showed up | **17** |
 | 🤝 Signed | **8** (Conor, Daud, Georgia, Harry, Lisa, Matt, Mohit, Tommy) |
 
@@ -100,9 +102,9 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 
 | Step | Rate |
 |---|---|
-| Opt-in → Application | 38% |
+| Opt-in → Application | 39% |
 | Application → GGP booked | 49% |
-| GGP show rate | 50% |
+| GGP show rate | 49% |
 | Show → Sign | 47% |
 | Application → Sign | 11% |
 
@@ -111,13 +113,13 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 | Cost | Value |
 |---|---|
 | Cost per application | £105 |
-| Cost per GGP booked | £217 |
-| Cost per show-up | £434 |
-| **Cost per acquisition (CPA)** | **£922** |
+| Cost per GGP booked | £213 |
+| Cost per show-up | £438 |
+| **Cost per acquisition (CPA)** | **£932** |
 
 **Ad spend split**
 
-- 🔥 Warm: £6,493.55
+- 🔥 Warm: £6,574.63
 - ❄️ Cold: £879.16
 
 ![VSL 2.0 — upgraded avatar — funnel](vsl2_funnel_stages.png)
@@ -135,4 +137,4 @@ _Signups from Stripe (live API). Show-ups from the SBC team Tick Sheet. Spend fr
 > _Applications + GGP-booked are TRUE daily series (from submission timestamps). Opt-ins have no per-day source in the Opt-ins tab, so opt-ins appear as a total only, not a daily line._
 
 ---
-<!-- Auto-generated by the VSL dashboard nightly pipeline. Do not edit by hand. 15 Dec 2026, 03:24 GMT -->
+<!-- Auto-generated by the VSL dashboard nightly pipeline. Do not edit by hand. 16 Dec 2026, 03:24 GMT -->
